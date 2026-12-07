@@ -2,6 +2,10 @@
 
 # Laravel Go Saved Filter
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-saved-filter?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-saved-filter/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-saved-filter/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-saved-filter/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-saved-filter?style=flat-square)](LICENSE.md)
+
 Saved table views for [Laravel for Go](https://go.laravel.com). A view stores:
 
 - filters, sort, search and column searches;
